@@ -4,7 +4,7 @@ Bộ khung phát triển và đóng gói ứng dụng Java ME (J2ME / MIDP 2.0 /
 Công cụ có các tính năng
 inport thư viện
 hỗ trợ các độ phân giải phổ biến
-có hỗ trợ tùy chỉnh MIPS và CDLC
+có hỗ trợ tùy chỉnh MIDP và CLDC
 hỗ trợ build từ S40 ver 1 2 và 3+
 Bản Tiếng việt
 
@@ -14,7 +14,7 @@ A lightweight development and packaging framework for Java ME (J2ME / MIDP 2.0 /
 Features include:
 Library importing
 Support for common screen resolutions
-Customizable MIPS and CLDC settings
+Customizable MIDP and CLDC settings
 Build support for S40 versions 1, 2, and 3+
 English version
 
