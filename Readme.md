@@ -6,7 +6,7 @@ inport thư viện
 hỗ trợ các độ phân giải phổ biến
 có hỗ trợ tùy chỉnh MIPS và CDLC
 hỗ trợ build từ S40 ver 1 2 và 3+
-Bản tiếng anh
+Bản Tiếng việt
 
 Easy-j2me-sdk
 
@@ -17,3 +17,7 @@ Support for common screen resolutions
 Customizable MIPS and CLDC settings
 Build support for S40 versions 1, 2, and 3+
 English version
+
+Why is zip
+because im using mobile and cannot upload folder
+you can unzip to get source code
