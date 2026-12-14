@@ -23,3 +23,4 @@ because im using mobile and cannot upload folder
 you can unzip to get source code
 :)
 build with claude (free)
+Note : Android 8.1+
